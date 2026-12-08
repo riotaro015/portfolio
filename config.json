@@ -3,7 +3,7 @@
   "tagline": "- シナリオライター\n- ピクセルアーティスト\n- イラストレーター",
   "commission": {
     "status": "closed",
-    "reopen": "2026-12-01",
+    "reopen": "2026-12-15",
     "since": "2026-10-03"
   },
   "mail": {
@@ -217,6 +217,18 @@
         "name": "Kansai Kemoket 12"
       },
       "url": "https://skypalette.jp/kemoket/"
+    },
+    {
+      "name": "野郎フェス2027 -summer-",
+      "date": "2027-06-19",
+      "venue": "東京たま未来メッセ",
+      "status": "planned",
+      "url": "https://yaroufes.info/",
+      "tag": "18+",
+      "en": {
+        "venue": "Tokyo Tama Mirai Messe",
+        "name": "Yarou Fes 2027 -summer-"
+      }
     }
   ],
   "site": {
