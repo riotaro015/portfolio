@@ -199,7 +199,19 @@
         "venue": "Tokyo Ryutsu Center (TRC)",
         "name": "Shinshun Kemoket Musubi"
       },
-      "url": "https://skypalette.jp/kemoket/"
+      "url": "https://skypalette.jp/kemoket/",
+      "ko": {
+        "name": "신슌 케모켓 무스비",
+        "venue": "도쿄 유통 센터 (TRC)"
+      },
+      "zh-Hans": {
+        "name": "新春Kemoket 结",
+        "venue": "东京流通中心 (TRC)"
+      },
+      "zh-Hant": {
+        "name": "新春Kemoket 結",
+        "venue": "東京流通中心 (TRC)"
+      }
     },
     {
       "name": "ヤりすぎ！雄伝説",
@@ -212,6 +224,21 @@
         "venue": "Tokyo Big Sight",
         "note": "Petit-only event inside HARU COMIC CITY Tokyo 2027",
         "name": "Yarisugi! Osu Densetsu"
+      },
+      "ko": {
+        "name": "야리스기! 오스 전설",
+        "venue": "도쿄 빅 사이트",
+        "note": "HARU COMIC CITY 도쿄 2027 내 쁘띠 온리"
+      },
+      "zh-Hans": {
+        "name": "Yarisugi！雄传说",
+        "venue": "东京国际展示场 (Tokyo Big Sight)",
+        "note": "HARU COMIC CITY 东京 2027 内的Petit Only活动"
+      },
+      "zh-Hant": {
+        "name": "Yarisugi！雄傳說",
+        "venue": "東京國際展示場 (Tokyo Big Sight)",
+        "note": "HARU COMIC CITY 東京 2027 內的Petit Only活動"
       }
     },
     {
@@ -223,7 +250,19 @@
         "venue": "INTEX Osaka",
         "name": "Kansai Kemoket 12"
       },
-      "url": "https://skypalette.jp/kemoket/"
+      "url": "https://skypalette.jp/kemoket/",
+      "ko": {
+        "name": "간사이 케모켓 12",
+        "venue": "인텍스 오사카"
+      },
+      "zh-Hans": {
+        "name": "关西Kemoket 12",
+        "venue": "INTEX大阪"
+      },
+      "zh-Hant": {
+        "name": "關西Kemoket 12",
+        "venue": "INTEX大阪"
+      }
     },
     {
       "name": "野郎フェス2027 -summer-",
@@ -235,6 +274,18 @@
       "en": {
         "venue": "Tokyo Tama Mirai Messe",
         "name": "Yarou Fes 2027 -summer-"
+      },
+      "ko": {
+        "name": "야로 페스 2027 -summer-",
+        "venue": "도쿄 타마 미라이 멧세"
+      },
+      "zh-Hans": {
+        "name": "Yarou Fes 2027 -summer-",
+        "venue": "东京多摩未来展览馆"
+      },
+      "zh-Hant": {
+        "name": "Yarou Fes 2027 -summer-",
+        "venue": "東京多摩未來展覽館"
       }
     }
   ],
