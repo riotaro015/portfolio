@@ -80,7 +80,7 @@ h2::before{content:"■ "}
 .grp a:hover small,.grp a:focus-visible small,.grp button:hover small,.grp button:focus-visible small{color:var(--text)}
 .grp button{border-style:dashed}
 footer{margin-top:36px;text-align:center;color:var(--dim);font-size:12px}
-.opt{display:flex;align-items:center;gap:6px;margin-top:0;font-size:13px}
+.opt{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:0;font-size:13px}
 .opt span:first-child{color:var(--hi);margin-right:6px}
 .opt button{padding:2px 12px;border:2px solid var(--line);background:transparent;color:var(--dim);font:inherit;cursor:pointer}
 .opt button[aria-pressed=true]{background:var(--hi);border-color:var(--hi);color:var(--bg)}
@@ -136,7 +136,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;
   <div class="bar"><span>RIOTARO.EXE</span><span id="clock">PLAY 00:00</span></div>
   <div class="opts">
     <h2 class="optt">OPTION</h2>
-    <div class="opt" role="group" aria-label="Language"><span>LANGUAGE</span><button type="button" data-lang="ja">日本語</button><button type="button" data-lang="en">ENGLISH</button></div>
+    <div class="opt" role="group" aria-label="Language"><span>LANGUAGE</span><button type="button" data-lang="ja">日本語</button><button type="button" data-lang="en">ENGLISH</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="zh-Hans">简体中文</button><button type="button" data-lang="zh-Hant">繁體中文</button></div>
     <div class="opt" role="group" aria-label="CRT"><span>CRT</span><button type="button" data-crt="1">ON</button><button type="button" data-crt="0">OFF</button></div>
   </div>
   <div class="colL">
@@ -175,12 +175,17 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;
 
   const T={
     ja:{open:"受付中",limited:"少数のみ受付",closed:"停止中",mail:"メールで依頼する",cd:(n,d)=>"受付再開まで あと <b>"+n+"</b> 日 ("+d+")",alt:"アイコン (クリックで話しかけられます)",talk:["▶ 話しかける","▶ もっと話す"],ev:{confirmed:"参加確定",planned:"参加予定",absent:"不参加",space:"スペース",left:n=>n<=0?"本日開催!":"あと "+n+" 日",wd:"ja-JP",next:"直近",book:"新刊"}},
-    en:{open:"OPEN",limited:"LIMITED",closed:"CLOSED",mail:"Request by email",cd:(n,d)=>"Reopens in <b>"+n+"</b> day"+(n===1?"":"s")+" ("+d+")",alt:"icon (click to talk)",talk:["▶ TALK","▶ MORE"],ev:{confirmed:"CONFIRMED",planned:"PLANNED",absent:"NOT ATTENDING",space:"Booth",left:n=>n<=0?"Today!":"in "+n+" day"+(n===1?"":"s"),wd:"en-US",next:"NEXT",book:"NEW BOOK"}}
+    en:{open:"OPEN",limited:"LIMITED",closed:"CLOSED",mail:"Request by email",cd:(n,d)=>"Reopens in <b>"+n+"</b> day"+(n===1?"":"s")+" ("+d+")",alt:"icon (click to talk)",talk:["▶ TALK","▶ MORE"],ev:{confirmed:"CONFIRMED",planned:"PLANNED",absent:"NOT ATTENDING",space:"Booth",left:n=>n<=0?"Today!":"in "+n+" day"+(n===1?"":"s"),wd:"en-US",next:"NEXT",book:"NEW BOOK"}},
+    ko:{open:"접수 중",limited:"소수만 접수",closed:"접수 중단",mail:"메일로 의뢰하기",cd:(n,d)=>"접수 재개까지 <b>"+n+"</b>일 ("+d+")",alt:"아이콘 (클릭하면 말을 겁니다)",talk:["▶ 말 걸기","▶ 더 듣기"],ev:{confirmed:"참가 확정",planned:"참가 예정",absent:"불참",space:"부스",left:n=>n<=0?"오늘 개최!":"앞으로 "+n+"일",wd:"ko-KR",next:"다음",book:"신간"}},
+    "zh-Hans":{open:"受理中",limited:"少量受理",closed:"暂停受理",mail:"通过邮件委托",cd:(n,d)=>"距离重新受理还有 <b>"+n+"</b> 天 ("+d+")",alt:"图标（点击可对话）",talk:["▶ 聊聊","▶ 继续聊"],ev:{confirmed:"确定参加",planned:"计划参加",absent:"不参加",space:"展位",left:n=>n<=0?"今天举行！":"还有 "+n+" 天",wd:"zh-CN",next:"最近",book:"新刊"}},
+    "zh-Hant":{open:"受理中",limited:"少量受理",closed:"暫停受理",mail:"透過郵件委託",cd:(n,d)=>"距離重新受理還有 <b>"+n+"</b> 天 ("+d+")",alt:"圖示（點擊可對話）",talk:["▶ 聊聊","▶ 繼續聊"],ev:{confirmed:"確定參加",planned:"計劃參加",absent:"不參加",space:"展位",left:n=>n<=0?"今天舉行！":"還有 "+n+" 天",wd:"zh-TW",next:"最近",book:"新刊"}}
   };
-  const guess=(navigator.language||"").slice(0,2)==="ja"?"ja":"en";
+  const _nl=(navigator.language||"").toLowerCase();
+  const guess=_nl.startsWith("ja")?"ja":_nl.startsWith("ko")?"ko":_nl.startsWith("zh")?(/(tw|hk|mo|hant)/.test(_nl)?"zh-Hant":"zh-Hans"):"en";
   let lang=guess;
   try{lang=localStorage.lang||guess}catch(e){}
-  const tx=(k,fb)=>lang==="en"&&c.en&&c.en[k]!==undefined?c.en[k]:(c[k]!==undefined?c[k]:fb);
+  if(!T[lang])lang=guess;
+  const tx=(k,fb)=>lang!=="ja"&&c[lang]&&c[lang][k]!==undefined?c[lang][k]:(c[k]!==undefined?c[k]:fb);
 
   document.title=c.brand||c.name;
   $("foot").textContent=c.brand||c.name;$("year").textContent=new Date().getFullYear();
@@ -230,7 +235,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;
       return e.date.replace(/-/g,"/")+" ("+w+")"},tg=(t,k)=>{const s=document.createElement("span");s.className="tag "+k;s.textContent=t;return s};
     let nextDone=false;
     for(const e of evs){
-      const o=(lang==="en"&&e.en)||{},venue=o.venue||e.venue,nm=o.name||e.name,left=Math.round((JST(e.date)-today)/864e5);
+      const o=e[lang]||{},venue=o.venue||e.venue,nm=o.name||e.name,left=Math.round((JST(e.date)-today)/864e5);
       if(e.status==="absent"){
         const li=document.createElement("li");li.append("× ");
         if(e.url){const a=document.createElement("a");a.href=e.url;a.target="_blank";a.rel="noopener noreferrer";a.textContent=nm;li.append(a)}else li.append(nm);
@@ -246,7 +251,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;
       card.append(n,d1,d2);
       if(e.book){const bk=document.createElement("div");bk.className="bk";
         const bt=document.createElement("div");bt.className="bt";bt.append(tg(E.book,"nb"),e.book.title);
-        const bs=document.createElement("small");bs.textContent=(lang==="en"&&e.book.en&&e.book.en.spec)||e.book.spec;
+        const bs=document.createElement("small");bs.textContent=(e.book[lang]&&e.book[lang].spec)||e.book.spec;
         bk.append(bt,bs);card.append(bk)}
       if(o.note||e.note){const d3=document.createElement("small");d3.textContent=o.note||e.note;card.append(d3)}
       evBox.append(card);
@@ -254,14 +259,14 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;
     // ---- カテゴリ別リンク ----
     box.textContent="";
     document.getElementById("siteSlot").textContent="";
-    if(c.site){const S=c.site,o=(lang==="en"&&S.en)||{};
+    if(c.site){const S=c.site,o=S[lang]||{};
       const a=document.createElement("a");a.className="sitebn";a.href=S.url;a.target="_blank";a.rel="noopener noreferrer me";
       a.innerHTML='<img alt="" loading="lazy"><span class="st"><b></b><small></small></span>';
       a.querySelector("img").src=S.image;
       a.querySelector("b").textContent="▶ "+(o.title||S.title||S.label);a.querySelector("small").textContent=(o.desc||S.desc||"")+"  "+S.label;
       const h=document.createElement("h2");h.textContent=S.heading||"OFFICIAL SITE";
       const sec=document.createElement("section");sec.className="cat site";sec.append(h,a);document.getElementById("siteSlot").append(sec)}
-    const eg=(lang==="en"&&c.en&&c.en.groups)||[];
+    const eg=(c[lang]&&c[lang].groups)||[];
     c.groups.forEach((grp,gi)=>{
       const items=[];
       grp.links.forEach((l,li)=>{
