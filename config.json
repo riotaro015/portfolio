@@ -115,23 +115,23 @@
     "name": "Riotaro",
     "tagline": "- Scenario Writer\n- Pixel Artist\n- Illustrator",
     "talk": [
-      "Q. What got you into drawing?\nA. COVID gave me free time.",
-      "Q. Why did you start pixel art?\nA. I wanted to make the assets for my own free game.",
-      "Q. What's the most fun moment when drawing?\nA. When I manage to draw different textures well, like wood and metal.",
+      "Q. What got you into drawing?\nA. I had more free time during the pandemic.",
+      "Q. Why did you start pixel art?\nA. I wanted to make the assets for a free game myself.",
+      "Q. What's the most fun part of making pixel art or drawing?\nA. When I manage to draw different textures well, like wood and metal.",
       "Q. What tools do you use?\nA. Aseprite for pixel art, Clip Studio Paint for illustrations.",
-      "Q. Where did you learn to draw?\nA. I'm entirely self-taught; I'm bad at learning from others.",
+      "Q. Where did you learn to draw?\nA. I'm not good at learning from others, so I'm entirely self-taught.",
       "Q. Why so many furry characters?\nA. I've loved them for ages, so it came naturally.",
       "Q. What kinds of characters do you like?\nA. Herbivores, like cows and horses.",
       "Q. Where does the name BESTIAWORKS come from?\nA. \"Bestia\", Latin for beast, found in a dictionary.",
-      "Q. What do you keep in mind when drawing?\nA. I gather plenty of references and observe before I start.",
+      "Q. What do you keep in mind when drawing?\nA. I gather plenty of references and study them before I start drawing.",
       "Q. How long does a piece take?\nA. About 8 hours for an illustration, 5 hours for a manga page.",
       "Q. How long does a pixel animation take?\nA. About 20 hours for a 5-second animation.",
-      "Q. What do you have while working?\nA. No music. I drink water and avoid energy drinks.",
-      "Q. What games are you into lately?\nA. I get hooked on short games. My favorite is Downwell.",
-      "Q. How did you start making doujinshi?\nA. I attended Kemoket in 2023 as a visitor and wanted to make my own.",
+      "Q. What do you have while working?\nA. No music. I drink water. I'm not a fan of energy drinks.",
+      "Q. What games are you into lately?\nA. I get hooked on games I can play in short bursts. My favorite is Downwell.",
+      "Q. How did you start making doujinshi?\nA. I went to Kemoket as a visitor for the first time in 2023 and wanted to make my own.",
       "Q. Any genres you won't draw for commissions?\nA. Basically none. Feel free to ask for anything.",
-      "Q. Do you like getting feedback and boosts?\nA. I love them. Send them anytime♥",
-      "Q. What's your favorite food?\nA. Curry. I eat it three times a week.",
+      "Q. Do you like getting feedback and boosts?\nA. They make me incredibly happy. Send them anytime♥",
+      "Q. What's your favorite food?\nA. Curry. I eat it at least three times a week.",
       "Q. What do you do on days off?\nA. I just create things all day.",
       "Q. What's your goal?\nA. To finally finish the game I'm making.",
       "Q. What's your daily rhythm like?\nA. I'm a real night owl, often drawing until dawn.",
@@ -142,14 +142,14 @@
         "title": "SNS",
         "descs": [
           "Daily posts & announcements",
-          "Daily posts & announcements (sub)"
+          "Daily posts & announcements (secondary account)"
         ]
       },
       {
         "title": "SHOP / WORKS",
         "descs": [
-          "Goods & works shop",
-          "Books & collections"
+          "Online shop for merch & works",
+          "Doujinshi & collected works"
         ]
       },
       {
@@ -164,7 +164,7 @@
         "descs": [
           "Support & exclusive posts",
           "Support & exclusive posts",
-          "Send an anonymous message"
+          "Send anonymous feedback or a message"
         ]
       }
     ]
@@ -251,15 +251,15 @@
     "heading": "OFFICIAL SITE",
     "ko": {
       "title": "BESTIA WORKS",
-      "desc": "공식 사이트 / 작품・프로젝트・동인지 정리"
+      "desc": "공식 사이트 / 작품·프로젝트·동인지 모음"
     },
     "zh-Hans": {
       "title": "BESTIA WORKS",
-      "desc": "官方网站 / 作品・项目・同人志汇总"
+      "desc": "官方网站 / 作品、项目、同人志汇总"
     },
     "zh-Hant": {
       "title": "BESTIA WORKS",
-      "desc": "官方網站 / 作品・專案・同人誌彙總"
+      "desc": "官方網站 / 作品、專案、同人誌彙整"
     }
   },
   "ko": {
@@ -267,26 +267,26 @@
     "tagline": "- 시나리오 라이터\n- 픽셀 아티스트\n- 일러스트레이터",
     "talk": [
       "Q. 그림을 그리기 시작한 계기는?\nA. 코로나로 시간이 생겼기 때문입니다.",
-      "Q. 픽셀 아트를 시작한 계기는?\nA. 프리 게임 소재를 직접 만들고 싶었기 때문입니다.",
+      "Q. 픽셀 아트를 시작한 계기는?\nA. 무료 게임에 쓸 소재를 직접 만들고 싶었기 때문입니다.",
       "Q. 픽셀 아트나 그림을 그릴 때 가장 즐거운 순간은?\nA. 나무나 금속처럼 질감이 다른 것들을 잘 구분해서 그렸을 때입니다.",
-      "Q. 사용하는 소프트는?\nA. 픽셀 아트는 Aseprite, 일러스트는 클립 스튜디오입니다.",
-      "Q. 그림은 어디서 배웠나요?\nA. 남에게 배우는 게 서툴러서 전부 독학입니다.",
-      "Q. 왜 수인 캐릭터가 많나요?\nA. 아주 옛날부터 좋아해서, 그리는 것도 자연스럽게 그렇게 됐습니다.",
+      "Q. 어떤 프로그램을 사용하시나요?\nA. 픽셀 아트는 Aseprite, 일러스트는 클립 스튜디오입니다.",
+      "Q. 그림은 어디서 배웠나요?\nA. 남에게 배우는 게 잘 안 맞아서 전부 독학입니다.",
+      "Q. 왜 수인 캐릭터가 많나요?\nA. 아주 오래전부터 좋아해서, 그리는 것도 자연스럽게 그렇게 됐습니다.",
       "Q. 좋아하는 캐릭터 타입은?\nA. 소나 말 같은 초식동물 캐릭터입니다.",
-      "Q. BESTIAWORKS라는 이름의 유래는?\nA. 라틴어 사전에서 찾은 「Bestia(짐승)」입니다.",
-      "Q. 그릴 때 의식하는 점은?\nA. 바로 그리기 시작하지 않고, 충분한 자료를 모아 관찰하는 것입니다.",
+      "Q. BESTIAWORKS라는 이름의 유래는?\nA. 라틴어 사전에서 찾은 'Bestia(짐승)'입니다.",
+      "Q. 그릴 때 신경 쓰는 점은?\nA. 바로 그리기 시작하지 않고, 충분한 자료를 모아 관찰하는 것입니다.",
       "Q. 제작 시간은 얼마나 걸리나요?\nA. 일러스트 한 장에 8시간, 만화 한 페이지에 5시간 정도입니다.",
       "Q. 픽셀 애니메이션 제작 시간은?\nA. 5초 애니메이션에 20시간 정도 걸립니다.",
-      "Q. 작업할 때 곁에 두는 것은?\nA. 음악은 듣지 않고, 음료는 물입니다. 에너지 드링크는 잘 못 마십니다.",
+      "Q. 작업할 때 곁에 두는 것은?\nA. 음악은 듣지 않고 물을 마십니다. 에너지 드링크는 별로 안 좋아합니다.",
       "Q. 요즘 빠진 게임은?\nA. 짧게 즐길 수 있는 게임을 파고들곤 합니다. 최애는 Downwell입니다.",
-      "Q. 동인지를 만들기 시작한 계기는?\nA. 2023년 케모켓에 처음 일반 참가하고, 나도 만들어 보고 싶어졌기 때문입니다.",
+      "Q. 동인지를 만들기 시작한 계기는?\nA. 2023년 케모켓에 처음 일반 참가자로 갔다가 저도 동인지를 만들어 보고 싶어졌습니다.",
       "Q. 의뢰에서 꺼리는 장르가 있나요?\nA. 기본적으로 없습니다. 무엇이든 의뢰해 주세요.",
       "Q. 감상이나 부스트를 받으면 기쁜가요?\nA. 엄청 기쁩니다. 언제든 기다리고 있습니다♥",
       "Q. 좋아하는 음식은?\nA. 카레입니다. 일주일에 세 번은 먹습니다.",
       "Q. 쉬는 날은 뭘 하나요?\nA. 종일 창작만 하며 보냅니다.",
       "Q. 앞으로의 목표는?\nA. 만들고 있는 게임을 드디어 완성하는 것입니다.",
-      "Q. 생활 리듬은?\nA. 상당한 야행성이라 새벽까지 그릴 때가 많습니다.",
-      "Q. 후원 사이트가 있나요?\nA. FANBOX와 Patreon에서 후원과 한정 공개를 하고 있습니다."
+      "Q. 생활 리듬은?\nA. 완전히 올빼미형이라 동틀 때까지 그림을 그리는 날이 많습니다.",
+      "Q. 후원 사이트가 있나요?\nA. FANBOX와 Patreon에서 후원을 받고 후원자 전용 콘텐츠를 공개하고 있습니다."
     ],
     "groups": [
       {
@@ -299,7 +299,7 @@
       {
         "title": "SHOP / 작품",
         "descs": [
-          "굿즈와 작품 판매",
+          "굿즈와 작품 온라인 판매",
           "동인지와 작품집 판매"
         ]
       },
@@ -313,9 +313,9 @@
       {
         "title": "SUPPORT / 응원",
         "descs": [
-          "후원과 한정 공개",
-          "후원과 한정 공개",
-          "익명으로 감상과 메시지"
+          "후원 및 후원자 전용 콘텐츠",
+          "후원 및 후원자 전용 콘텐츠",
+          "익명으로 감상이나 메시지 보내기"
         ]
       }
     ]
@@ -326,38 +326,38 @@
     "talk": [
       "Q. 开始画画的契机是？\nA. 因为疫情多出了时间。",
       "Q. 开始做像素画的契机是？\nA. 想自己准备免费游戏的素材。",
-      "Q. 画像素画或插画时最开心的瞬间是？\nA. 能把木材、金属等不同质感区分着画出来的时候。",
+      "Q. 画像素画或插画时最开心的瞬间是？\nA. 能画出木材和金属等材料各自的质感时。",
       "Q. 使用的软件是？\nA. 像素画用Aseprite，插画用Clip Studio。",
-      "Q. 画画是在哪里学的？\nA. 我不擅长向别人学，全部是自学的。",
+      "Q. 画画是在哪里学的？\nA. 因为不太擅长跟别人学，所以全部是自学的。",
       "Q. 为什么兽人角色这么多？\nA. 从很久以前就喜欢，画起来自然就这样了。",
       "Q. 喜欢的角色类型是？\nA. 牛、马等草食动物角色。",
-      "Q. BESTIAWORKS这个名字的由来是？\nA. 在拉丁语词典里找到的「Bestia（野兽）」。",
-      "Q. 画画时注意的点是？\nA. 不马上动笔，先收集足够的资料并仔细观察。",
-      "Q. 制作时间大概多久？\nA. 插画一张约8小时，漫画一页约5小时。",
+      "Q. BESTIAWORKS这个名字的由来是？\nA. 在拉丁语词典里找到的“Bestia（野兽）”。",
+      "Q. 画画时会注意什么？\nA. 不马上动笔，先收集足够的资料并仔细观察。",
+      "Q. 制作时间大概多久？\nA. 一张插画约8小时，一页漫画约5小时。",
       "Q. 像素动画的制作时间是？\nA. 5秒的动画大约要20小时。",
-      "Q. 工作时的搭配是？\nA. 不听音乐，喝的是水。不太能喝能量饮料。",
-      "Q. 最近沉迷的游戏是？\nA. 总会沉迷于能短时间游玩的游戏。最喜欢的是Downwell。",
-      "Q. 开始做同人志的契机是？\nA. 2023年第一次以普通参加者身份去了Kemoket，觉得自己也想做做看。",
-      "Q. 委托有不擅长的题材吗？\nA. 基本上没有。什么都可以委托。",
+      "Q. 工作时的标配是？\nA. 不听音乐，喝的是水。不太喜欢能量饮料。",
+      "Q. 最近沉迷的游戏是？\nA. 我总会迷上那些能随时玩一小会儿的游戏。最喜欢的是Downwell。",
+      "Q. 开始做同人志的契机是？\nA. 2023年第一次以观众身份参加Kemoket，觉得自己也想做做看。",
+      "Q. 委托有不擅长的题材吗？\nA. 基本上没有不想画的题材。什么都可以委托。",
       "Q. 收到感想或打赏会开心吗？\nA. 非常开心，随时欢迎♥",
-      "Q. 喜欢的食物是？\nA. 咖喱。一周吃三次。",
+      "Q. 喜欢的食物是？\nA. 咖喱。一周至少吃三次。",
       "Q. 休息日做什么？\nA. 整天都在创作。",
-      "Q. 今后的目标是？\nA. 把正在制作的游戏终于完成。",
-      "Q. 生活节奏是？\nA. 是个夜猫子，经常画到天亮。",
-      "Q. 有赞助网站吗？\nA. 在FANBOX和Patreon上有赞助与限定公开。"
+      "Q. 今后的目标是？\nA. 早日完成正在制作的游戏。",
+      "Q. 作息习惯是？\nA. 是个十足的夜猫子，经常画到天亮。",
+      "Q. 有赞助网站吗？\nA. 可以在FANBOX和Patreon上赞助我，那里还有赞助者专享内容。"
     ],
     "groups": [
       {
         "title": "SNS",
         "descs": [
           "日常与公告在这里",
-          "日常与公告（备用）"
+          "日常与公告（副号）"
         ]
       },
       {
         "title": "SHOP / 作品",
         "descs": [
-          "周边与作品贩售",
+          "周边与作品网店",
           "同人志与作品集贩售"
         ]
       },
@@ -371,9 +371,9 @@
       {
         "title": "SUPPORT / 应援",
         "descs": [
-          "赞助与限定公开",
-          "赞助与限定公开",
-          "匿名留言与感想"
+          "赞助与赞助者专享内容",
+          "赞助与赞助者专享内容",
+          "匿名发送感想或留言"
         ]
       }
     ]
@@ -384,38 +384,38 @@
     "talk": [
       "Q. 開始畫畫的契機是？\nA. 因為疫情多出了時間。",
       "Q. 開始做像素畫的契機是？\nA. 想自己準備免費遊戲的素材。",
-      "Q. 畫像素畫或插畫時最開心的瞬間是？\nA. 能把木材、金屬等不同質感區分著畫出來的時候。",
+      "Q. 畫像素畫或插畫時最開心的瞬間是？\nA. 能畫出木頭和金屬等材質各自的質感時。",
       "Q. 使用的軟體是？\nA. 像素畫用Aseprite，插畫用Clip Studio。",
-      "Q. 畫畫是在哪裡學的？\nA. 我不擅長向別人學，全部是自學的。",
+      "Q. 畫畫是在哪裡學的？\nA. 因為不太擅長跟別人學，所以全是自學的。",
       "Q. 為什麼獸人角色這麼多？\nA. 從很久以前就喜歡，畫起來自然就這樣了。",
       "Q. 喜歡的角色類型是？\nA. 牛、馬等草食動物角色。",
       "Q. BESTIAWORKS這個名字的由來是？\nA. 在拉丁語詞典裡找到的「Bestia（野獸）」。",
-      "Q. 畫畫時注意的點是？\nA. 不馬上動筆，先收集足夠的資料並仔細觀察。",
-      "Q. 製作時間大概多久？\nA. 插畫一張約8小時，漫畫一頁約5小時。",
+      "Q. 畫畫時會注意什麼？\nA. 不馬上動筆，先收集足夠的資料並仔細觀察。",
+      "Q. 製作時間大概多久？\nA. 一張插畫約8小時，一頁漫畫約5小時。",
       "Q. 像素動畫的製作時間是？\nA. 5秒的動畫大約要20小時。",
-      "Q. 工作時的搭配是？\nA. 不聽音樂，喝的是水。不太能喝能量飲料。",
-      "Q. 最近沉迷的遊戲是？\nA. 總會沉迷於能短時間遊玩的遊戲。最喜歡的是Downwell。",
-      "Q. 開始做同人誌的契機是？\nA. 2023年第一次以普通參加者身分去了Kemoket，覺得自己也想做做看。",
-      "Q. 委託有不擅長的題材嗎？\nA. 基本上沒有。什麼都可以委託。",
+      "Q. 工作時的標配是？\nA. 不聽音樂，喝的是水。不太喜歡能量飲料。",
+      "Q. 最近沉迷的遊戲是？\nA. 我總會迷上那些能隨時玩一下的遊戲。最喜歡的是Downwell。",
+      "Q. 開始做同人誌的契機是？\nA. 2023年第一次以一般參加者身分去了Kemoket，覺得自己也想做做看。",
+      "Q. 委託有不擅長的題材嗎？\nA. 基本上沒有不想畫的題材。什麼都可以委託。",
       "Q. 收到感想或打賞會開心嗎？\nA. 非常開心，隨時歡迎♥",
-      "Q. 喜歡的食物是？\nA. 咖哩。一週吃三次。",
+      "Q. 喜歡的食物是？\nA. 咖哩。一週至少吃三次。",
       "Q. 休息日做什麼？\nA. 整天都在創作。",
-      "Q. 今後的目標是？\nA. 把正在製作的遊戲終於完成。",
-      "Q. 生活節奏是？\nA. 是個夜貓子，經常畫到天亮。",
-      "Q. 有贊助網站嗎？\nA. 在FANBOX和Patreon上有贊助與限定公開。"
+      "Q. 今後的目標是？\nA. 早日完成正在製作的遊戲。",
+      "Q. 生活作息是？\nA. 是個十足的夜貓子，經常畫到天亮。",
+      "Q. 有贊助網站嗎？\nA. 可以在FANBOX和Patreon上贊助我，那裡還有贊助者限定內容。"
     ],
     "groups": [
       {
         "title": "SNS",
         "descs": [
           "日常與公告在這裡",
-          "日常與公告（備用）"
+          "日常與公告（副帳號）"
         ]
       },
       {
         "title": "SHOP / 作品",
         "descs": [
-          "周邊與作品販售",
+          "周邊與作品網路商店",
           "同人誌與作品集販售"
         ]
       },
@@ -423,15 +423,15 @@
         "title": "COMMISSION / 委託",
         "descs": [
           "插畫付費委託",
-          "透過郵件直接諮詢"
+          "透過電子郵件直接洽詢"
         ]
       },
       {
         "title": "SUPPORT / 應援",
         "descs": [
-          "贊助與限定公開",
-          "贊助與限定公開",
-          "匿名留言與感想"
+          "贊助與贊助者限定內容",
+          "贊助與贊助者限定內容",
+          "匿名分享心得或留言"
         ]
       }
     ]
