@@ -253,6 +253,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;
     }
     // ---- カテゴリ別リンク ----
     box.textContent="";
+    document.getElementById("siteSlot").textContent="";
     if(c.site){const S=c.site,o=(lang==="en"&&S.en)||{};
       const a=document.createElement("a");a.className="sitebn";a.href=S.url;a.target="_blank";a.rel="noopener noreferrer me";
       a.innerHTML='<img alt="" loading="lazy"><span class="st"><b></b><small></small></span>';
