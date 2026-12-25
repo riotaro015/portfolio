@@ -96,6 +96,12 @@
           "favicon": "ico/fanbox.png"
         },
         {
+          "label": "Patreon",
+          "url": "https://www.patreon.com/c/Riotaro",
+          "desc": "支援・限定公開",
+          "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAD60lEQVR4nMWXvWscRxjGfzOzH7cHUiwFgzoZg1QE1KUSJFgQFRJpDMJVXLo0SIVtCLgNxqX/A0kxNiRgEGpEJNSJKyKuiFClK/RRGDvCd5Hh9nZ35k2jvSDr9j5kJXlgmvl4n2ffmXneWQUYwPq+P6W1/hH4DvgSUFwvBDgFNp1zP6Vp+gdgFEAQBN8rpX4Gvrhm0iI0ROSHJEnWVRAEXymlfgciIAO8f5k852iKyNcqDMNfgIVByJVSFxqAiFxofYr4VYVhWAeG89jdVhljAEjTlDRNO87xPI8gCBARnHNFoXKFf6kwDHvKzb+02WwCcOPGDW7fvs34+DgjIyMANBoNjo+PqdVqnJ6eAlAul7HWdg8ehqF0a6VSSXzfF0BmZmZkeXlZDg8PpQgnJyfy8uVLmZ6eFkCiKOoav6uAKIrE930ZGhqS5eXlS2RZlkmWZZKmqWRZdmHMOSdPnz7tKaJQQKlUaovY2tpqE6ZpKtbawgw45y7Mefz4sQBSLpcHE1AulwWQZ8+eiYhIq9UqJO0Ea61kWSatVksmJydFa90xE7ro0MVxzK1bt3j48CHOOXzf73VWL0BrjYgQBAELCws459D6Ml1HAcYYnHPcvXuXcrmMc6593weFiDA5OVkstGgRwJ07dxCRK5PnyK9v3wKstQRBwMTExAW3uwqUUlSr1f4FKKWw1jI0NMTo6Gi7b1BYazHG8OHDB9bW1vA8r6MpFW6B7/sDHzw5t98syzDGoJRicXGRt2/ftu25LwF5sE4LiuZaa1FKobXG8zzq9ToPHjxgZWWFKIoKLblj9VNKdS04n5IrpTDG0Gw2qVarbG5usrKyQq1WI4qibkWpswCtNc1mk7OzM8bGxgpvQt7/8eNHnj9/zqtXr6jVau3+forRJQEigjGGOI55//49ExMTHbci36J6vc78/DyVSgWlFGEYtn2kZyWk4AzkLnZwcNAm+xS5sz169IhKpcLw8DClUgkRIcuyrmnvKSDH7u5ux/6cfH9/n9XVVaIoIkmSvkl7Csitd3t7u32fO42/ePGCJEnaGbsKCl9EWmviOGZjY4PZ2VmSJMH3/bago6MjpqamaLVanyWg6xZorXny5AlxHBMEAUopPM9DKcXS0hJnZ2d4nndl8q4CnHMEQUC1WmVubo6dnR3evXvH3t4e9+/f582bN10Npl/0fJTmnqC15ubNmzQaDeI47mkwgwio0+NZnt/rNE0xxhQWlgGQf3RDA7+dExdGtNa2C5TW+rPTfs6lgM3//ddMJ0myLyL3gPp/QM45R0NE7iVJsq8BkyTJunPuW+A18Cf/7NF1Qs5jv3bOfZMkyTpg/ga4/ubsYW0UbgAAAABJRU5ErkJggg=="
+        },
+        {
           "label": "WaveBox",
           "url": "https://wavebox.me/wave/1bi1nmw6vppyi0s9/",
           "desc": "匿名で感想・メッセージ",
@@ -156,6 +162,7 @@
       {
         "title": "SUPPORT",
         "descs": [
+          "Support & exclusive posts",
           "Support & exclusive posts",
           "Send an anonymous message"
         ]
